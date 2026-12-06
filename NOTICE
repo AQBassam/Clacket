@@ -1,0 +1,3 @@
+The MIT licence in LICENSE covers this project's own code. Third-party material keeps its own licence:
+the Tajawal font (assets/fonts/Tajawal-LICENSE.txt), the libraries in vendor/ (their licence files there),
+and images and other sources listed in docs/CREDITS.md.
